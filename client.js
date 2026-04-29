@@ -27314,8 +27314,8 @@ i.targetScale = targetScale
                 a = t.id === I.playerId,
                 c = t.id === _n;
             if (t.type !== 3 && t.stats && t.stats.alive) {
-let min = 0.5 * (fe.nameplateSize / 250)
-let max = 2.0 * (fe.nameplateSize / 250)
+let min = 0.5 
+let max = 2.0
 
 let castsOnPlayer = targettedPlayers.get(t.id) || []
 let targetScale = (l ? 1 : 0) * (1 + castsOnPlayer.length / 10)

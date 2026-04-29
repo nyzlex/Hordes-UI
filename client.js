@@ -27321,7 +27321,6 @@ let castsOnPlayer = targettedPlayers.get(t.id) || []
 let targetScale = (l ? 1 : 0) * (1 + castsOnPlayer.length / 10)
 
 t.namePlateScale = vt(t.namePlateScale + (targetScale - t.namePlateScale) * 0.25,min,max)
-                t.namePlateScale = vt(t.namePlateScale + ((l ? 1 : 0) - t.namePlateScale) * .25, .5, 1);
                 let m = l ? 1 : Math.max(.1, Math.min(1, 1 - n)) * .7,
                     g = l || o ? 1 : Math.min(.8, c ? .9 : m * .75 + .2),
                     v = t.skills.timedSkill !== void 0;
